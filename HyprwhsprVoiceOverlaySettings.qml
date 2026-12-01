@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -40,7 +41,7 @@ PluginSettings {
             anchors.bottom: parent.bottom
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 anchors.verticalCenter: parent.verticalCenter
                 name: header.open ? "expand_more" : "chevron_right"
                 size: Theme.iconSizeSmall

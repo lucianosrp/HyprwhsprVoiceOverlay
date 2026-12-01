@@ -5,6 +5,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "styles"
 
 DesktopPluginComponent {
@@ -260,7 +261,7 @@ DesktopPluginComponent {
             border.width: 1
             border.color: Theme.withAlpha(root.accent, root.active ? 0.55 : 0.25)
         }
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: root.active ? "mic" : "mic_off"
             size: 15
